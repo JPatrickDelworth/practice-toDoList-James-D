@@ -1,0 +1,23 @@
+body {
+  background-color:powderblue;
+}
+
+
+#title {
+  color:blue;
+}
+
+.myList {
+  color:black;
+  list-style-position: inside;
+  list-style-type:initial;
+  margin: auto;
+  width: fit-content;
+  text-align: left;
+  
+}
+
+.listTitle {
+  color:darkorange;
+  
+}
